@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "118 mugalim-trener tört aptalyk kurstan sertifikat aldy",
-   "kh2": "Küzgü es aluu 1–8-noyabr",
-   "kh3": "Mugalimdik orundar: mugalimderge chakırık"
+   "kh1": "IAEZdin mektepterinde 142 psixolog ishteyt; ministrlik bosh orundardy yanvarga cheyin tolturuuga umtulat",
+   "kh2": "118 mugalim-trener tört aptalyk kurstan sertifikat aldy",
+   "kh3": "Küzgü es aluu 1–8-noyabr"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "118 учителей-тренеров завершили четырёхнедельный курс по STEAM и инклюзивному обучению",
-   "kh2": "Осенние каникулы 1–8 ноября",
-   "kh3": "Вакансии: приглашаем учителей"
+   "kh1": "В школах ОЭЗИ работают 142 психолога; министерство намерено заполнить оставшиеся вакансии к январю",
+   "kh2": "118 учителей-тренеров завершили четырёхнедельный курс по STEAM и инклюзивному обучению",
+   "kh3": "Осенние каникулы 1–8 ноября"
   }
  }
 });
